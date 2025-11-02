@@ -1,0 +1,27 @@
+body {
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+background: #f0f4f8;
+color: #333;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+}
+
+.container {
+text-align: center;
+background: #fff;
+padding: 40px;
+border-radius: 10px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+color: #0078d7;
+margin-bottom: 10px;
+}
+
+p {
+font-size: 1.1em;
+}
